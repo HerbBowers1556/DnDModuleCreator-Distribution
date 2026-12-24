@@ -1,0 +1,17 @@
+# D&D Module Creator
+
+This repository distributes the Windows x64 app, sample adventures, screenshots, and release notes. Development takes place in a separate private repository.
+
+## Get started
+
+1. When the first release is available, download `DnDModuleCreator-win-x64.zip` from [GitHub Releases](https://github.com/HerbBowers1556/DnDModuleCreator-Distribution/releases).
+2. Extract the entire archive and run `DnDModuleCreator.exe`. The app includes the .NET runtime.
+3. Choose **Open Sample** to explore *The Bell Below*. Choose **Save** to create your own copy.
+
+Press **F1** for the handbook. Keep the handbook, module format guide, and Samples folder beside the executable.
+
+## Adventures
+
+As adventures become available, download a `.dndmodule.json` file from [publish](publish/) and choose **Open…** in the editor. Each module carries its own creatures and attachments.
+
+See the [changelog](CHANGELOG.md) for updates.

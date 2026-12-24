@@ -1,0 +1,14 @@
+# Keep source, local files and release binaries out of public Git history.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/publish/
+!/publish/.gitkeep
+!/publish/*.dndmodule.json
+!/screenshots/
+!/screenshots/.gitkeep
+!/screenshots/*.png
+!/screenshots/*.jpg
+!/screenshots/*.jpeg
+!/screenshots/*.webp
