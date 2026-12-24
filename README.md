@@ -6,7 +6,7 @@ This repository distributes the Windows x64 app, sample adventures, screenshots,
 
 ## Get started
 
-1. When the first beta is available, download `DnDModuleCreator-win-x64.zip` from [GitHub Releases](https://github.com/HerbBowers1556/DnDModuleCreator-Distribution/releases).
+1. Download [DnDModuleCreator-win-x64.zip](https://github.com/HerbBowers1556/DnDModuleCreator-Distribution/releases/download/v1.0.0-beta.1/DnDModuleCreator-win-x64.zip) from [GitHub Releases](https://github.com/HerbBowers1556/DnDModuleCreator-Distribution/releases).
 2. Extract the entire archive and run `DnDModuleCreator.exe`. The app includes the .NET runtime.
 3. Choose **Open Sample** to explore *The Bell Below*. Choose **Save** to create your own copy.
 
